@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Jhonatan Rodrigues: Backend .NET e C#, Cloud AWS e Full Stack" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jhonatanrodriguess-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jhonatanrodriguess)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jhonatan--rodriguess-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jhonatan-rodriguess/)
 ![AWS re/Start Graduate](https://img.shields.io/badge/AWS-re%2FStart%20Graduate-232F3E?style=for-the-badge)
 
 </div>
